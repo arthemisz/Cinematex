@@ -68,7 +68,7 @@ export function createHero(items, createSlideCallback) {
 
   function startAutoPlay() {
     stopAutoPlay();
-    autoPlayTimer = setInterval(nextSlide, 10000); // 10 seconds
+    autoPlayTimer = setInterval(nextSlide, 3000); // 2 seconds
   }
 
   function stopAutoPlay() {

@@ -36,11 +36,7 @@ function handleRoute() {
     navigateTo(renderSeriesPage);
   } else if (parts[0] === 'celebrities') {
     navigateTo(renderCelebritiesPage);
-  } else if (parts[0] === 'details' && parts.length === 3) {
-    const [, type, id] = parts;
-    navigateTo(renderDetailsPage, type, id);
   } else {
-    // Default to home
     window.location.hash = '#home';
   }
 }

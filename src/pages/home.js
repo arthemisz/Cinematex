@@ -18,7 +18,7 @@ export default async function renderHomePage() {
       slide.innerHTML = `
         <div class="card-info">
           <h3>${movie.title}</h3>
-          <p>⭐ ${movie.vote_average.toFixed(1)}</p>
+          <p> ★ ${movie.vote_average.toFixed(1)}</p>
         </div>
       `;
       return slide;
@@ -28,14 +28,20 @@ export default async function renderHomePage() {
     // Trending Movies
     const trendingMovies = await fetchTrendingMovies();
     const movieCards = trendingMovies.results.slice(0, 10).map(m =>
-      createCard({ id: m.id, title: m.title, posterPath: m.poster_path, voteAverage: m.vote_average })
+      createCard({ id: m.id, title: m.title, posterPath: m.poster_path, voteAverage: m.vote_average, overview: m.overview, releaseDate: m.release_date })
     );
     main.appendChild(createSection('Trending Movies', movieCards));
 
     // Trending Series
     const trendingTV = await fetchTrendingTV();
     const tvCards = trendingTV.results.slice(0, 10).map(s =>
-      createCard({ id: s.id, title: s.name, posterPath: s.poster_path, voteAverage: s.vote_average, type: 'tv' })
+     createCard({ 
+      id: s.id, 
+      title: s.name, 
+      posterPath: s.poster_path, 
+      voteAverage: s.vote_average, 
+      overview: s.overview, 
+      releaseDate: s.release_date })
     );
     main.appendChild(createSection('Trending Series', tvCards));
 

@@ -19,7 +19,7 @@ export default async function renderSeriesPage() {
       slide.innerHTML = `
         <div class="card-info">
           <h3>${show.name}</h3>
-          <p>⭐ ${show.vote_average.toFixed(1)}</p>
+          <p>✪ ${show.vote_average.toFixed(1)}</p>
         </div>
       `;
       return slide;
@@ -61,7 +61,7 @@ export default async function renderSeriesPage() {
         seriesGrid.innerHTML = '';
         data.results.forEach(show =>
           seriesGrid.appendChild(
-            createCard({ id: show.id, title: show.name, posterPath: show.poster_path, voteAverage: show.vote_average, type: 'tv' })
+            createCard({ id: show.id, title: show.name, posterPath: show.poster_path, voteAverage: show.vote_average, overview: show.overview, releaseDate: show.first_air_date, type: 'tv' })
           )
         );
         const pagination = createPagination(currentPage, data.total_pages, async (page) => {

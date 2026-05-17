@@ -14,3 +14,5 @@ export const fetchByGenre = (genreId, page = 1) =>
 
 export const fetchMovieDetails = (id) =>
   request(`/movie/${id}`, { language: 'en-US' });
+export const searchMovies = (query, page = 1) =>
+  request('/search/movie', { query, page, language: 'en-US' });

@@ -37,10 +37,10 @@ export function renderFooter() {
 
   // ––– CHANGE THESE URLS TO YOUR OWN –––
   const socials = [
-    { name: 'GitHub',   url: 'https://github.com/your-username',       icon: 'github' },
-    { name: 'YouTube',  url: 'https://youtube.com/@yourchannel',       icon: 'youtube' },
-    { name: 'Instagram',url: 'https://instagram.com/yourhandle',       icon: 'instagram' },
-    { name: 'Gmail',    url: 'mailto:your.email@gmail.com',            icon: 'gmail' }
+    { name: 'GitHub',   url: 'https://github.com/arthemisz',       icon: 'github' },
+    { name: 'YouTube',  url: 'https://youtube.com/@arthemisz',       icon: 'youtube' },
+    { name: 'Instagram',url: 'https://instagram.com/melek_1235782',       icon: 'instagram' },
+    { name: 'Gmail',    url: 'melestically@gmail.com',            icon: 'gmail' }
   ];
 
   const icons = {
